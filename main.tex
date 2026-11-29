@@ -1,0 +1,182 @@
+\documentclass{my_resume}
+
+\usepackage{geometry, array, xcolor, paralist, scrextend, enumitem, verbatim, slantsc}
+\usepackage[most]{tcolorbox}
+\usepackage{hyperref}
+\usepackage{marginnote}
+\usepackage{xcolor}
+\usepackage{lmodern}
+
+\newtcolorbox{minipagefake}[1][]{enhanced jigsaw,breakable,boxsep=0pt,boxrule=0pt,colback=white,#1}
+
+ \geometry{
+     paper = letterpaper,
+     layout = letterpaper,
+     left=10mm,
+     right=10mm,
+     top=10mm,
+     bottom=10mm,
+ }
+
+\pagenumbering{gobble}
+
+\setlist{nolistsep}
+\setlist[itemize]{leftmargin=5.5mm}
+
+
+\begin{document}
+
+\vspace*{-5mm}
+\name{\bf Bumjin Joo}
+\vspace{1mm}
+\contact{bumjin.joo@gmail.com}{Bethesda, Maryland}{240-454-4291}
+\vspace{1mm}
+\links{{\href{https://linkedin.com/in/bumjin-joo/}{linkedin.com/in/bumjin-joo}}}{{\href{https://bumjinjoo.com}{bumjinjoo.com}}}
+\vspace{1mm}
+
+%%%%%%%%%%%%%%%%%%%% Education %%%%%%%%%%%%%%%%%%%%
+\section{Education}
+
+\edutwo {Brown University} {Providence, RI}
+        {MSc in \ Progress:  Computer Science - AI / Machine Learning} 
+        {4.0} {(Expected) Sept 2025 - Dec \ 2026}
+        {BSc with Honors: Computer Science - AI / Machine Learning}
+        {3.9} {Sept 2021 -  May 2025}
+\begin{coursework}
+    \item \textbf{Relevant Coursework:} Graduate \{Advanced Topics in Deep Learning, Research Topics in Self Supervised Learning, DL in Genomics\}, Systems for Machine Learning, DL, ML, Comp. Linguistics, Comp. Vision, Database Management, Networks, Software Engineering, Data Structures \& Algorithms, Multivariable Calculus, Linear Algebra, Statistical Inference \{I, II\} 
+    %  Comp. Molecular Biology
+\end{coursework}
+
+%%%%%%%%%%%%%%%%%%%% Work Experience %%%%%%%%%%%%%%%%%%%%
+\section{Experience}
+
+\expnosub   {KL Convergence}
+            {Dec 2025 - Present}
+            {Machine Learning Engineer}
+            {PyTorch, HuggingFace Transformers, vLLM, uv, Docker, AWS EC2 \& S3}
+            {Pittsburgh, PA}
+\begin{info}
+    \item Designing tailored AI systems to automate complex manual business workflows (e.g. LLM-as-a-judge, document parsing)
+    \item Locally deployed quantized, open-weight LLMs (Qwen 2.5, Gemma4) using vLLM for OpenAI API inference
+\end{info}
+
+\expheader  {RadAI Lab} {Rhode Island Hospital}
+            {Oct 2025 - Present}
+            {Research Intern}
+            {PyTorch, Jupyter, HuggingFace Transformers, Weights\&Biases, Pandas, Git}
+            {Providence, RI}
+\begin{info}
+    \item Researching general-purpose LLMs on multimodal text to achieve state-of-the-art (SOTA) PDAC cancer prognosis accuracy
+    \item Utilizing mixed precision and memory offloading with feature stores to train on imaging datasets too large to fit in memory
+\end{info}
+
+\expheader  {Graduate Deep Learning, Computer Vision} {Brown University}
+            {May 2022 - May 2026}
+            {Course Dev, Teaching Assistant}
+            {PyTorch, Tensorflow, NumPy, Jupyter, pandas, scikit-learn, Git, Bash}
+            {Providence, RI}
+\begin{info}
+    \item Developed an optimized reference implementation of the PyTorch autograd engine from scratch for classes with 300+ students
+    % \item Integrated Brown-hosted LLM inference (Meta / DeepSeek Llama) for contrastive modeling 
+    % \item Coordinated development and CI-CD of internal course codebases with up to 20 co-TAs
+    \item Introduced CI-CD with Github Actions to ensure course code availability, validity, and performance
+    \item Participated in weekly meetings to coordinate development, review class progress, and adjust content with up to 20 co-TAs
+    \item Mentored \& taught students in 1:1 and group settings through office hours, lab sections, and a research-based final project
+\end{info}
+
+\expheader  {Singh Lab} {Brown University}
+            {July 2022 - July 2025}
+            {Student Researcher}
+            {PyTorch, Weights\&Biases, Optuna, Git, matplotlib, Slurm,  Docker, Kubernetes}
+            {Providence, RI}
+\begin{info}
+    \item Built and trained uni \& multimodal deep learning models with transformers and contrastive learning for medical analytics
+    \item \textit{Senior Honors Thesis}: GraphSC - Created graph networks to multitask several stem cell maturity metrics with 50\% less error vs SOTA;  Validated learned representations through transfer learning, generalization, and graph interpretability tasks 
+\end{info}
+
+% \expheader  {Mahmood Lab} {Harvard Medical School}
+%             {May 2020 - Mar 2021}
+%             {Remote Research Intern}
+%             {PyTorch, Jupyter, pandas, scikit-learn, matplotlib}
+%             {Cambridge, MA}
+% \begin{info}
+%     \item {\it Publication}: {Pan-cancer integrative histology-genomic analysis via multimodal deep learning}, Cancer Cell, 2022
+%     \item Developed Multiple Instance Learning (MIL) models to make patient survival predictions on gigapixel biopsy images
+%     \item Trained GAN models to create high resolution biopsy samples to serve as artificial training data for rare cancers
+% \end{info}
+
+%%%%%%%%%%%%%%%%%%%% Projects %%%%%%%%%%%%%%%%%%%%
+\section{Projects}
+
+% \item 
+\projheader {Multimodal GW Transport} 
+            {Enhancing Mutlimodal Encoder Alignment with Unpaired Data}
+            {Sept 2025 - Dec 2025}
+            {PyTorch, torch.distributed, HuggingFace Transformers, timm, NumPy, Bash, Slurm}
+\begin{projinfo}
+    \item Contrastively aligned multimodal encoders on large, unpaired image-language datasets with Brown University's HPCC
+    \item Accelerated training time from days to hours by utilizing DDP \& NCCL ops for custom distributed passes on multiple GPUs
+    % \item Employed NCCL operations for multi-GPU routines on Brown's HPCC with numerical equivalence to single device operations
+\end{projinfo}
+
+\projheader {\href{https://drive.google.com/file/d/15dR2u52O0wm3t0_ctjyrHtfP4D6_ozk1/view}{YogaSplat}}
+            {Action Conditioned 4D Gaussian Splats}
+            {Mar 2025 - May 2025}
+            {PyTorch, NumPy, Jupyter, matplotlib, trimesh, Bash, Slurm}
+\begin{projinfo}
+    \item Designed a conditioned 4DGS model to generate novel-view videos of multiple distinct actions from animated 3D figures
+\end{projinfo}
+
+\projheader {Transformer Parallelization}
+            {Accelerating Transformer Models}
+            {Apr 2025}
+            {Python, PyTorch, torch.distributed, HuggingFace, matplotlib, Bash}
+\begin{projinfo}
+    \item Manually built several parallelization / acceleration techniques (data parallel, model parallel, pipeline parallel, KV caching)
+    \item Evaluated and profiled parallelism technique performance on several synthetic system setups with a transformer model  
+\end{projinfo}
+
+% \projheader {SGEMM CUDA Kernels}
+%             {Accelerating Standard General Matrix Multiplication (SGEMM) on GPU}
+%             {Apr 2025}
+%             {C++, CUDA, Python, matplotlib}
+% \begin{projinfo}
+%     \item Implemented several unique CUDA approaches for SGEMM to efficiently utilize multiple GPU cores in parallel
+%     \item Bench-marked implementation of SGEMM CUDA techniques like shared memory caching against CuBLAS standard
+% \end{projinfo}
+
+% \projheader {BERT Q\&A}
+%             {Tuning BERT to Answer Questions}
+%             {Nov 2023}
+%             {Python, Google Cloud Platform (GCP), PyTorch, HuggingFace, NumPy, NLTK, spaCy}
+% \begin{projinfo}
+%     \item Created a text processing pipeline and trained transformer models to highlight answers in a given text for a given question
+%     % \item Fine-tuned an "off-the-shelf" HuggingFace BERT model to quickly achieve stable performance with limited  resources
+%     \item Fine-tuned an LLM model from HuggingFace to achieve reference performance with limited resources in hours
+% \end{projinfo}
+
+%%%%%%%%%%%%%%%%%%%% Community Involvement %%%%%%%%%%%%%%%%%%%%
+% \section{Community Involvement}
+
+% \commheader {DAEBAK Dance Association}
+%             {Brown University}
+%             {Sept 2021 - Jun 2025}
+%             {Vice-Director (2024 -  2025), Secretary (2023 - 2024), Comm. Chair (2021 - 2022), Performer (2021 - 2025)}
+% \begin{projinfo}
+%     \item Managed 100+ performers through practices and performances for over 800+ audience members with automated data queries
+%     \begin{itemize}[topsep=.5mm]
+%         \item Coordinated schedule conflicts, room assignments, ticket sales, \textit{etc.} with automated spreadsheet queries and visualization
+%     \end{itemize}
+%     \item Flexibly adapted to diverse work (making Figma graphics, editing performance audio, managing social media) 
+% \end{projinfo}
+
+
+%%%%%%%%%%%%%%%%%%%% Skills %%%%%%%%%%%%%%%%%%%%
+\section{Technical Skills}
+\begin{skills}
+    \item \textbf{Languages:} Python, C++, Java, Golang, SQL, Bash, \LaTeX,  MATLAB, HTML/CSS, JavaScript
+    \item \textbf{Technologies}: PyTorch, TensorFlow, Optuna, CUDA, Git, Github Actions, Conda, uv, torch.distributed, PySpark, Docker, Kubernetes, Google Cloud Platform, AWS EC2, AWS S3, React, Linux, Slurm
+\end{skills}
+
+
+\end{document}
